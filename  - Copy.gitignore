@@ -1,0 +1,12 @@
+target/
+data/
+*.class
+.idea/
+*.iml
+.mvn/
+node_modules/
+dist/
+src/main/resources/static/
+.env
+*.log
+.DS_Store
